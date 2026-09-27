@@ -1,4 +1,4 @@
-# Hi, I'm Akinyemi Sodiq Adeyinka 👋
+# Hi, I'm Akinyemi Sodiq Adeyinka 
 
 I'm a backend-focused software engineer based in Lagos, Nigeria.
 
