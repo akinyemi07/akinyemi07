@@ -67,4 +67,4 @@ A project-based learning platform concept designed around practical software eng
 
 ---
 
-*Learning, building, breaking things, fixing them, and getting better every day.*
+*Learning, building, breaking things, fixing them, and getting better every day- with hopes of changing the world someday.*
